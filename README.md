@@ -221,7 +221,7 @@ These optimized views simplify Power BI reporting and improve dashboard performa
 ## Executive Overview
 
 <p align="center">
-<img src="screenshots/executive_overview.png" width="95%">
+<img src="Screenshots/1_executive_overview.png" width="95%">
 </p>
 
 ---
@@ -229,7 +229,7 @@ These optimized views simplify Power BI reporting and improve dashboard performa
 ## Product Category Analysis
 
 <p align="center">
-<img src="screenshots/category_analysis.png" width="95%">
+<img src="Screenshots/2_category_analysis.png" width="95%">
 </p>
 
 ---
@@ -237,7 +237,7 @@ These optimized views simplify Power BI reporting and improve dashboard performa
 ## Geographic Analysis
 
 <p align="center">
-<img src="screenshots/geographic_analysis.png" width="95%">
+<img src="Screenshots/3_geographic_analysis.png" width="95%">
 </p>
 
 ---
@@ -245,7 +245,7 @@ These optimized views simplify Power BI reporting and improve dashboard performa
 ## Customer Segmentation
 
 <p align="center">
-<img src="screenshots/customer_segmentation.png" width="95%">
+<img src="Screenshots/4_customer_segmentation.png" width="95%">
 </p>
 
 ---
