@@ -250,17 +250,6 @@ These optimized views simplify Power BI reporting and improve dashboard performa
 
 ---
 
-# 🚀 Future Enhancements
-
-- Deploy dashboard using Power BI Service
-- Build a GenAI-powered Natural Language to SQL chatbot
-- Integrate Streamlit web application
-- Automated ETL pipeline using Python
-- Predictive Customer Churn Model
-- Sales Forecasting using Machine Learning
-
----
-
 # 📚 Dataset
 
 Brazilian Olist E-Commerce Public Dataset
